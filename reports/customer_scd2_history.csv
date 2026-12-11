@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,city,state,segment,loyalty_tier,effective_start_date,effective_end_date,is_current
+25,Elizabeth,Ahmed,Seattle,WA,Budget,Gold,2025-12-22,2026-01-01,0
+25,Elizabeth,Ahmed,Chicago,IL,Budget,Bronze,2026-01-02,,1
+27,Patricia,Davis,Dallas,TX,Budget,Platinum,2023-06-11,2026-01-23,0
+27,Patricia,Davis,Boston,MA,Regular,Bronze,2026-01-24,,1
+30,Karen,Malik,San Diego,CA,Regular,Platinum,2025-02-03,2026-05-19,0
+30,Karen,Malik,Chicago,IL,Budget,Gold,2026-05-20,,1
+32,Joseph,Thomas,Miami,FL,Budget,Bronze,2023-01-15,2026-04-15,0
+32,Joseph,Thomas,Miami,FL,Regular,Gold,2026-04-16,,1
+41,Jennifer,Davis,Seattle,WA,Regular,Platinum,2025-04-12,2026-04-25,0
+41,Jennifer,Davis,Chicago,IL,Premium,Gold,2026-04-26,,1
+48,Jennifer,Siddiqui,San Diego,CA,Regular,Gold,2025-12-06,2026-01-21,0
+48,Jennifer,Siddiqui,Dallas,TX,Premium,Platinum,2026-01-22,,1
+69,Sarah,Williams,Denver,CO,Premium,Platinum,2024-12-20,2026-01-19,0
+69,Sarah,Williams,Seattle,WA,Premium,Platinum,2026-01-20,,1
+74,Omar,Siddiqui,Austin,TX,Premium,Gold,2024-11-07,2026-01-03,0
+74,Omar,Siddiqui,Miami,FL,Regular,Gold,2026-01-04,,1
+77,Richard,Siddiqui,San Diego,CA,Premium,Silver,2025-02-15,2026-03-31,0
+77,Richard,Siddiqui,Miami,FL,Premium,Gold,2026-04-01,,1
+90,Sarah,Wilson,Atlanta,GA,Regular,Platinum,2024-05-04,2026-05-07,0
+90,Sarah,Wilson,Phoenix,AZ,Premium,Silver,2026-05-08,,1

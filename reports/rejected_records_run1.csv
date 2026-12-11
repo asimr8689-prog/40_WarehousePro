@@ -1,0 +1,9 @@
+source_table,natural_key,reason,raw_row_json
+orders,845,missing store_id,"{""order_id"": ""845"", ""customer_id"": ""168"", ""store_id"": """", ""order_date"": ""2024-04-16"", ""status"": ""returned"", ""order_total"": ""1172.78""}"
+orders,1927,unknown customer_id '999999',"{""order_id"": ""1927"", ""customer_id"": ""999999"", ""store_id"": ""2"", ""order_date"": ""2023-10-23"", ""status"": ""completed"", ""order_total"": ""2716.51""}"
+order_items,845,order_item references unknown/rejected order_id '845',"{""order_item_id"": ""2532"", ""order_id"": ""845"", ""product_id"": ""26"", ""quantity"": ""2"", ""unit_price"": ""368.46"", ""discount_pct"": ""5"", ""line_total"": ""700.07""}"
+order_items,845,order_item references unknown/rejected order_id '845',"{""order_item_id"": ""2533"", ""order_id"": ""845"", ""product_id"": ""39"", ""quantity"": ""3"", ""unit_price"": ""157.57"", ""discount_pct"": ""0"", ""line_total"": ""472.71""}"
+order_items,1927,order_item references unknown/rejected order_id '1927',"{""order_item_id"": ""5745"", ""order_id"": ""1927"", ""product_id"": ""36"", ""quantity"": ""3"", ""unit_price"": ""537.81"", ""discount_pct"": ""0"", ""line_total"": ""1613.43""}"
+order_items,1927,order_item references unknown/rejected order_id '1927',"{""order_item_id"": ""5746"", ""order_id"": ""1927"", ""product_id"": ""41"", ""quantity"": ""2"", ""unit_price"": ""580.57"", ""discount_pct"": ""5"", ""line_total"": ""1103.08""}"
+order_items,1937,non-positive quantity '-2',"{""order_item_id"": ""5781"", ""order_id"": ""1937"", ""product_id"": ""55"", ""quantity"": ""-2"", ""unit_price"": ""101.92"", ""discount_pct"": ""5"", ""line_total"": ""387.3""}"
+order_items,2690,non-positive unit_price '0',"{""order_item_id"": ""8034"", ""order_id"": ""2690"", ""product_id"": ""91"", ""quantity"": ""3"", ""unit_price"": ""0"", ""discount_pct"": ""0"", ""line_total"": ""471.78""}"

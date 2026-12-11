@@ -1,0 +1,9 @@
+store_id,store_name,region,city,state
+1,Store 001 - San Diego,North,San Diego,CA
+2,Store 002 - Portland,North,Portland,OR
+3,Store 003 - Boston,East,Boston,MA
+4,Store 004 - Seattle,West,Seattle,WA
+5,Store 005 - Dallas,West,Dallas,TX
+6,Store 006 - Boston,South,Boston,MA
+7,Store 007 - Atlanta,North,Atlanta,GA
+8,Store 008 - Chicago,North,Chicago,IL

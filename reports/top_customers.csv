@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,segment,loyalty_tier,lifetime_revenue,order_count
+74,Omar,Siddiqui,Premium,Gold,29950.14,9
+126,Michael,Miller,Regular,Silver,28738.35,8
+149,Michael,Garcia,Premium,Platinum,27657.9,16
+6,Elizabeth,Miller,Budget,Platinum,26207.27,11
+91,John,Martin,Regular,Gold,25694.8,11
+89,David,Lee,Regular,Silver,25208.36,10
+127,Karen,Smith,Budget,Gold,25203.3,11
+281,Ahmed,Moore,Budget,Bronze,25154.84,10
+359,Charles,Martin,Regular,Gold,25040.54,11
+112,James,Siddiqui,Regular,Gold,24582.92,10

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+venv/
+.venv/
+*.egg-info/
+.DS_Store
+warehouse.db
+data/processed/*.db
+logs/*.log

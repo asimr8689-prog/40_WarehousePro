@@ -1,0 +1,121 @@
+product_id,product_name,category,unit_cost,unit_price
+1,Hair Dryer #1,Beauty & Personal Care,125.37,154.72
+2,Dress #2,Apparel,32.45,64.17
+3,Sneakers #3,Apparel,8.64,15.02
+4,Camera #4,Electronics,270.84,643.72
+5,Air Fryer #5,Home & Kitchen,158.73,331.89
+6,Cookware Set #6,Home & Kitchen,84.33,130.62
+7,Blender #7,Home & Kitchen,54.33,84.69
+8,Sneakers #8,Apparel,235.89,393.81
+9,Toaster #9,Home & Kitchen,189.38,373.45
+10,Coffee Maker #10,Home & Kitchen,36.56,58.35
+11,Tent #11,Sports & Outdoors,253.28,429.02
+12,Sneakers #12,Apparel,103.75,234.49
+13,Textbook #13,Books,45.16,73.02
+14,Cookbook #14,Books,146.31,209.36
+15,Tent #15,Sports & Outdoors,90.98,191.37
+16,Running Shoes #16,Sports & Outdoors,235.68,382.66
+17,Sneakers #17,Apparel,112.68,271.75
+18,Air Fryer #18,Home & Kitchen,299.19,429.01
+19,Shampoo #19,Beauty & Personal Care,286.14,515.08
+20,Cookbook #20,Books,134.34,212.09
+21,Novel #21,Books,246.59,550.97
+22,Bicycle Helmet #22,Sports & Outdoors,46.06,73.41
+23,Hoodie #23,Apparel,50.47,88.33
+24,Yoga Mat #24,Sports & Outdoors,137.47,271.82
+25,Electric Razor #25,Beauty & Personal Care,162.64,390.42
+26,Children's Book #26,Books,165.38,368.46
+27,Hoodie #27,Apparel,269.17,510.88
+28,Novel #28,Books,37.26,56.74
+29,Biography #29,Books,54.07,107.95
+30,Electric Razor #30,Beauty & Personal Care,290.21,473.35
+31,Yoga Mat #31,Sports & Outdoors,8.11,12.46
+32,Hair Dryer #32,Beauty & Personal Care,169.61,355.16
+33,Coffee Maker #33,Home & Kitchen,115.37,207.89
+34,Textbook #34,Books,208.68,291.31
+35,Tablet #35,Electronics,35.84,62.39
+36,Headphones #36,Electronics,250.24,537.81
+37,Jacket #37,Apparel,106.2,235.72
+38,Electric Razor #38,Beauty & Personal Care,107.75,142.97
+39,Children's Book #39,Books,99.08,157.57
+40,Novel #40,Books,11.66,19.19
+41,Camera #41,Electronics,241.01,580.57
+42,Cookbook #42,Books,157.22,301.47
+43,Dress #43,Apparel,130.78,235.49
+44,Dumbbell Set #44,Sports & Outdoors,59.98,123.23
+45,Yoga Mat #45,Sports & Outdoors,222.53,522.51
+46,Running Shoes #46,Sports & Outdoors,131.72,158.83
+47,Cookware Set #47,Home & Kitchen,87.11,184.23
+48,Smartwatch #48,Electronics,35.02,81.72
+49,Vacuum Cleaner #49,Home & Kitchen,101.17,181.58
+50,Hoodie #50,Apparel,259.48,489.39
+51,Biography #51,Books,181.11,361.26
+52,Shampoo #52,Beauty & Personal Care,107.64,247.48
+53,Face Cream #53,Beauty & Personal Care,245.05,518.96
+54,Dress #54,Apparel,179.1,371.41
+55,T-Shirt #55,Apparel,75.38,101.92
+56,Hoodie #56,Apparel,46.7,79.62
+57,Face Cream #57,Beauty & Personal Care,174.57,305.49
+58,Running Shoes #58,Sports & Outdoors,209.56,427.26
+59,Air Fryer #59,Home & Kitchen,54.23,85.44
+60,Vacuum Cleaner #60,Home & Kitchen,253.39,508.11
+61,T-Shirt #61,Apparel,147.96,215.08
+62,Running Shoes #62,Sports & Outdoors,154.1,284.08
+63,Children's Book #63,Books,127.61,292.46
+64,Dumbbell Set #64,Sports & Outdoors,29.39,36.45
+65,Vacuum Cleaner #65,Home & Kitchen,14.65,21.86
+66,Jeans #66,Apparel,235.32,455.43
+67,Running Shoes #67,Sports & Outdoors,155.69,302.74
+68,Dress #68,Apparel,247.87,415.66
+69,Speaker #69,Electronics,217.1,414.72
+70,Yoga Mat #70,Sports & Outdoors,222.12,455.3
+71,Vacuum Cleaner #71,Home & Kitchen,263.07,326.71
+72,Jacket #72,Apparel,259.35,340.55
+73,Speaker #73,Electronics,244.51,360.12
+74,Textbook #74,Books,208.29,483.1
+75,Electric Razor #75,Beauty & Personal Care,53.96,74.52
+76,Cookware Set #76,Home & Kitchen,242.6,470.91
+77,Perfume #77,Beauty & Personal Care,181.07,256.92
+78,Biography #78,Books,90.35,139.82
+79,Shampoo #79,Beauty & Personal Care,45.0,97.88
+80,Yoga Mat #80,Sports & Outdoors,297.78,692.98
+81,Toaster #81,Home & Kitchen,260.49,397.14
+82,Biography #82,Books,249.4,546.16
+83,Children's Book #83,Books,149.39,291.41
+84,Hoodie #84,Apparel,127.2,227.38
+85,Novel #85,Books,123.84,269.32
+86,Biography #86,Books,139.14,255.25
+87,Shampoo #87,Beauty & Personal Care,261.33,601.4
+88,Camera #88,Electronics,291.78,590.94
+89,Biography #89,Books,255.78,571.51
+90,Dumbbell Set #90,Sports & Outdoors,290.6,660.33
+91,Tent #91,Sports & Outdoors,100.25,157.26
+92,Hair Dryer #92,Beauty & Personal Care,43.53,100.47
+93,Hoodie #93,Apparel,229.86,289.56
+94,Children's Book #94,Books,9.8,23.6
+95,Coffee Maker #95,Home & Kitchen,139.67,347.69
+96,Dumbbell Set #96,Sports & Outdoors,298.73,711.64
+97,Biography #97,Books,51.9,125.21
+98,T-Shirt #98,Apparel,198.1,302.2
+99,Hoodie #99,Apparel,271.62,384.39
+100,Tent #100,Sports & Outdoors,219.17,478.19
+101,Yoga Mat #101,Sports & Outdoors,212.59,255.41
+102,Yoga Mat #102,Sports & Outdoors,44.15,65.96
+103,Children's Book #103,Books,7.74,16.29
+104,Speaker #104,Electronics,129.58,177.76
+105,Smartphone #105,Electronics,118.01,253.72
+106,Headphones #106,Electronics,97.44,228.52
+107,Coffee Maker #107,Home & Kitchen,233.17,508.1
+108,Toaster #108,Home & Kitchen,297.92,412.83
+109,Hair Dryer #109,Beauty & Personal Care,7.5,15.34
+110,Tent #110,Sports & Outdoors,218.12,439.84
+111,Coffee Maker #111,Home & Kitchen,186.74,331.48
+112,Blender #112,Home & Kitchen,269.49,372.44
+113,Smartwatch #113,Electronics,220.35,365.12
+114,Tent #114,Sports & Outdoors,238.37,362.83
+115,Novel #115,Books,78.21,154.96
+116,Textbook #116,Books,89.05,215.83
+117,Speaker #117,Electronics,254.89,596.08
+118,Air Fryer #118,Home & Kitchen,184.04,265.98
+119,Tent #119,Sports & Outdoors,195.62,434.07
+120,Coffee Maker #120,Home & Kitchen,118.84,179.85

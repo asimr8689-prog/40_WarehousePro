@@ -1,0 +1,9 @@
+region,store_name,revenue,order_count
+East,Store 003 - Boston,556134.66,270
+North,Store 007 - Atlanta,631229.36,296
+North,Store 001 - San Diego,586562.55,280
+North,Store 002 - Portland,584521.16,271
+North,Store 008 - Chicago,536288.55,264
+South,Store 006 - Boston,610147.69,284
+West,Store 005 - Dallas,589926.71,282
+West,Store 004 - Seattle,527301.0,238
